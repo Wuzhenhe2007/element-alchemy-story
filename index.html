@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>元素炼金屋 · 被撕去的第七页</title>
+<meta name="description" content="剧情驱动的化学冒险：少年林昭与炉心火灵小燧，沿着被撕去的第七页，把一座座冷掉的炉子重新点着。">
+<link rel="stylesheet" href="story-art.css">
+</head>
+<body>
+<div id="app" data-mode="boot">
+  <div id="bg-layer" data-bg="title"><div class="grain"></div><div class="vig"></div></div>
+
+  <div id="topbar" aria-label="章节信息">
+    <div class="ch-chip"><i class="dot" id="tb-dot"></i><b id="tb-ch">序章</b><span id="tb-title">烧杯里的火</span></div>
+    <div class="tb-spacer"></div>
+    <button class="tb-btn" id="tb-route" title="本章路线">路线</button>
+    <button class="tb-btn" id="tb-book" title="反应笔记 / 线索 / 人物">炼金手记</button>
+    <button class="tb-btn" id="tb-sound" title="音效开关">音效 开</button>
+    <button class="tb-btn" id="tb-menu" title="菜单">菜单</button>
+  </div>
+
+  <div id="vn-layer">
+    <div class="vn-portraits" id="vn-pts"></div>
+    <div class="vn-box" id="vn-box">
+      <div class="vn-name" id="vn-name">林昭</div>
+      <div class="vn-text" id="vn-text"></div>
+      <div class="vn-skip" id="vn-hint">点击 / 空格 继续</div>
+      <div class="vn-next" id="vn-next">▼</div>
+    </div>
+  </div>
+
+  <div id="explore-layer">
+    <div class="ex-head"><div class="t" id="ex-title"></div><div class="s" id="ex-sub"></div></div>
+    <div id="ex-spots"></div>
+    <div class="ex-read" id="ex-read"><div class="ex-name" id="ex-name"></div><div class="ex-text" id="ex-text"></div><div class="ex-next">▼</div></div>
+    <div class="ex-bar" id="ex-bar"><div class="prog" id="ex-prog"></div></div>
+  </div>
+
+  <div id="battle-layer"></div>
+  <div id="route-layer"></div>
+  <div id="card-layer"></div>
+  <div id="resume-layer"></div>
+  <div id="end-layer"></div>
+  <div id="modal-layer"></div>
+  <div id="toast"></div>
+  <div id="stamp"></div>
+  <div id="fx-layer"><div class="fade" id="fade"></div></div>
+</div>
+
+<script src="story-reactions.js"></script>
+<script src="story-portraits.js"></script>
+<script src="story-data-prologue.js"></script>
+<script src="story-data-ch1.js"></script>
+<script src="story-battle.js"></script>
+<script src="story-engine.js"></script>
+</body>
+</html>
